@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [{ url: "/media/feast.jpg", width: 2000, height: 1060 }] },
   twitter: { card: "summary_large_image" },
 };
-export const viewport: Viewport = { themeColor: "#3f1019", viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#242424", viewportFit: "cover" };
 
 const jsonLd = {
   "@context": "https://schema.org",
